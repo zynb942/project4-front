@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal dashboard</title>
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">⚡ Personal Dash</h2>
+        <nav>
+            <ul>
+                <li>Profile</li>
+                <li>Stats</li>
+                <li>Skills</li>
+            </ul>
+        </nav>
+
+        <div class="header-buttons">
+            <button class="theme">🌙 Dark Theme</button>
+            <button class="reset">↺ Reset</button>
+        </div>
+
+        <button class="menu-btn">☰</button>
+    </header>
+
+    <main>
+
+        <div class="bom-info">
+            <p class="window-size"> <strong>Window Size: </strong> <span> 0*0</span></p>
+            <p class="shortcut"> <strong>Shortcut Hint: </strong> <span> Press <kbd>T</kbd> for Theme | <kbd>Esc</kbd>
+                    to Reset</span></p>
+            <p class="lastupdated"> <strong>Last Updated: </strong> <span>Just now</span></p>
+        </div>
+
+        <div class="grid-2cols">
+
+            <div class="sidebar-col">
+
+                <div class="profile-card">
+
+                    <div class="avatar">
+                        <p>Z</p>
+                    </div>
+                    <h3 class="job">Zynb Devoloper</h3>
+                    <span class="status-badge status-available">Available</span>
+                    <p class="profile-bio">Passionate Front-End Web Developer crafting interactive user experiences
+                        using JavaScript & Web Technologies.</p>
+                    <div class="profile-info">
+                        <div class="profile-info-item">
+                            <p class="role">Role:</p>
+                            <p class="role-value">Frontend Engineer</p>
+                        </div>
+                        <div class="profile-info-item">
+                            <p class="location">Location:</p>
+                            <p class="location-value">Cairo, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="view-controls">
+                    <h3 class="view-header">View controls</h3>
+                    <p class="hideBio">Hide Bio</p>
+                    <p class="hideSkills">Hide Skills Section</p>
+                </div>
+
+            </div>
+
+            <div class="main-col">
+
+                <div class="stats-section">
+
+                    <div class="stat-card">
+                        <p class="stat-number">12</p>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <p class="stat-number">4</p>
+                        <p class="stat-label">Courses Passed</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <p class="stat-number">85</p>
+                        <p class="stat-label">Tasks Finished</p>
+                    </div>
+
+                </div>
+
+                <form class="editProfile">
+
+                    <h3 class="form-title">Edit Profile</h3>
+
+                    <div class="input-item">
+                        <label for="name" class="inpt-lbl">Full Name</label>
+                        <input type="text" class="name" id="name" name="name" value="Zynb Devoloper">
+                    </div>
+
+                    <div class="input-item">
+                        <label for="bio" class="txtarea-lbl">Bio</label>
+                        <textarea name="bio" id="bio" class="bio-space">Passionate Front-End Web Developer crafting interactive user experiences using JavaScript & Web Technologies.</textarea>
+                        <p class="charcounter"><small>Live preview active</small><small>109/150</small></p>
+                    </div>
+
+                    <div class="input-item">
+                        <label for="status" class="status-select">Status</label>
+                        <select name="status" id="statusSelection">
+                            <option value="Available">Available</option>
+                            <option value="Busy">Busy</option>
+                            <option value="Offline">Offline</option>
+                        </select>
+                    </div>
+
+                    <button class="form-btn">Save Profile Changes</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+</body>
+
+</html>
